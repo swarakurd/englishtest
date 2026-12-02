@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ckb" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17182c">
+  <meta name="description" content="ڕاهێنانی ئینگلیزی بۆ مەرحەلەی دوو. ٦٠ پرسیاری هەڵبژاردن لە گرامەر، ڕیدینگ و لیستنینگ.">
+  <title>ڕاهێنانی ئینگلیزی | مەرحەلەی دوو</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="grammar.js" defer></script>
+  <script src="reading.js" defer></script>
+  <script src="listening.js" defer></script>
+  <script src="quiz.js" defer></script>
+</head>
+<body>
+  <div class="hero">
+    <header class="topbar wrap">
+      <div class="brand" lang="en" dir="ltr">English Practice</div>
+      <p class="stage">مەرحەلەی ٢</p>
+    </header>
+    <div class="intro wrap">
+      <div>
+        <p class="intro-label">لیڤڵی ١ و ٢</p>
+        <h1>ڕاهێنانی ئینگلیزی</h1>
+      </div>
+      <div class="total-progress">
+        <div class="total-line">
+          <span>پێشکەوتنی گشتی</span>
+          <strong id="total-count" dir="ltr">٠ / ٦٠</strong>
+        </div>
+        <progress id="total-progress" max="60" value="0" aria-label="ژمارەی وەڵامە دراوەکان"></progress>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap workspace">
+    <section class="selectors" aria-labelledby="section-label">
+      <h2 id="section-label" class="section-label">بەشی ڕاهێنان</h2>
+      <div id="categories" class="categories" aria-label="بەشی ڕاهێنان">
+        <button class="category" data-category="grammar" type="button" aria-pressed="true">
+          <span class="category-icon" aria-hidden="true">Aa</span>
+          <span class="category-copy"><strong lang="en" dir="ltr">Grammar</strong><span>٢٠ پرسیار</span></span>
+        </button>
+        <button class="category" data-category="reading" type="button" aria-pressed="false">
+          <span class="category-icon" aria-hidden="true">≡</span>
+          <span class="category-copy"><strong lang="en" dir="ltr">Reading</strong><span>٢٠ پرسیار</span></span>
+        </button>
+        <button class="category" data-category="listening" type="button" aria-pressed="false">
+          <span class="category-icon" aria-hidden="true">▂▅▃</span>
+          <span class="category-copy"><strong lang="en" dir="ltr">Listening</strong><span>٢٠ پرسیار</span></span>
+        </button>
+      </div>
+    </section>
+
+    <section id="card" class="quiz" aria-label="پرسیار و وەڵام">
+      <div class="quiz-top">
+        <span id="section-progress" class="question-count"></span>
+        <div class="level-control" aria-label="هەڵبژاردنی لیڤڵ">
+          <button data-level="all" type="button" aria-pressed="true">هەردوو</button>
+          <button data-level="1" type="button" aria-pressed="false">لیڤڵی ١</button>
+          <button data-level="2" type="button" aria-pressed="false">لیڤڵی ٢</button>
+        </div>
+      </div>
+      <div id="quiz-content"></div>
+    </section>
+
+    <noscript><p>بۆ کارکردنی کوێزەکە، جاڤاسکریپت لە وێبگەڕەکەت چالاک بکە.</p></noscript>
+  </main>
+</body>
+</html>
